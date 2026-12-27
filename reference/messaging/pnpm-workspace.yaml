@@ -1,0 +1,4 @@
+# A workspace root of its own: installs and tests without the rest of lamsal-kit.
+packages: []
+allowBuilds:
+  esbuild: true
